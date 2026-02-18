@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KubaZiutek & Ksawibox007 - Oficjalna Strona</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap');
+        
+        body {
+            background-color: #0f172a;
+            color: white;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .brawl-font {
+            font-family: 'Bangers', cursive;
+            letter-spacing: 2px;
+        }
+
+        .card {
+            background: #1e293b;
+            border-radius: 0.9rem;
+        }
+
+        .progress-container {
+            background: #334155;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 24px;
+            border: 2px solid #475569;
+        }
+
+        #kuba-progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #ef4444, #f59e0b);
+            transition: width 1.5s ease-in-out;
+            width: 0%;
+        }
+
+        #ksawi-progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #9333ea, #3b82f6);
+            transition: width 1.5s ease-in-out;
+            width: 0%;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 177.77%; /* Shorts 9:16 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid #334155;
+            background: #000;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .counter-badge {
+            background: #ef4444;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            margin-left: 8px;
+            border: 2px solid white;
+        }
+        
+        .section-title {
+            @apply text-3xl brawl-font mb-6 uppercase flex items-center gap-3;
+        }
+
+        .roblox-header {
+            background: #2563eb;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.75rem;
+            display: inline-block;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .share-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px dashed rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Licznik odwiedzin -->
+    <div class="fixed top-4 right-4 z-50 bg-black/80 backdrop-blur-md border border-yellow-500/50 p-3 rounded-xl text-xs font-bold text-yellow-400 shadow-2xl">
+        EKIPA ONLINE: <span id="visit-count" class="text-white">...</span>
+    </div>
+
+    <header class="text-center mb-10">
+        <h1 class="text-5xl md:text-7xl brawl-font text-yellow-400 drop-shadow-lg mb-2 uppercase tracking-tighter italic">KUBAZIUTEK & KSAWIBOX007</h1>
+        <div class="inline-block bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Oficjalna Strona Ekipy</div>
+    </header>
+
+    <div class="max-w-6xl mx-auto space-y-12 pb-20">
+        
+        <!-- Sekcja Gruby Projekt -->
+        <section class="card p-6 border-2 border-blue-500/30 shadow-2xl bg-gradient-to-r from-[#1e293b] to-[#2563eb10]">
+            <div class="roblox-header">Roblox Studio</div>
+            <h2 class="text-3xl brawl-font text-white mb-4 italic uppercase">Gruby Projekt!</h2>
+            <p class="text-gray-300 italic text-lg leading-relaxed">
+                "Mój ziomek Ksawibox007 jest chory, ale jak wróci, wjeżdżamy z grubym projektem w Roblox Studio!"
+            </p>
+        </section>
+
+        <!-- Sekcja Najnowszych Filmów (Shortsy) -->
+        <section>
+            <h3 class="section-title text-red-500">
+                <span class="w-3 h-8 bg-red-600"></span> NAJNOWSZE SHORTSY (LIVE)
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="space-y-2 group">
+                    <div class="video-container group-hover:border-red-500 transition-colors">
+                        <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=KubaZiutek" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p class="text-[10px] font-bold text-center text-red-400 uppercase">KubaZiutek</p>
+                </div>
+                <div class="space-y-2 group">
+                    <div class="video-container group-hover:border-purple-500 transition-colors">
+                        <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=ksawibox007" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p class="text-[10px] font-bold text-center text-purple-400 uppercase">Ksawibox007</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="video-container border-blue-500/50">
+                        <iframe src="https://www.youtube.com/embed/videoseries?list=PL_MIX_ID" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p class="text-[10px] font-bold text-center text-blue-400 uppercase">Top Filmy</p>
+                </div>
+                <div class="space-y-2">
+                    <div class="video-container border-yellow-500/50">
+                        <iframe src="https://www.youtube.com/embed/videoseries?list=PL_LAST_ID" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p class="text-[10px] font-bold text-center text-yellow-400 uppercase">Nasza Ekipa</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cele Subskrypcji -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="card p-6 border-b-4 border-red-500 shadow-xl">
+                <h2 class="text-2xl brawl-font mb-4 uppercase text-yellow-400">KUBAZIUTEK: 1000 SUBS</h2>
+                <div class="progress-container mb-4">
+                    <div id="kuba-progress-bar"></div>
+                </div>
+                <div class="flex justify-between text-xl font-bold">
+                    <span id="kuba-current" class="text-red-500 font-mono">0</span>
+                    <span class="text-yellow-500 font-mono">1000</span>
+                </div>
+                <div class="mt-4 p-3 bg-red-600/10 border border-red-500/30 rounded-lg">
+                    <p class="text-sm font-bold text-red-400 uppercase text-center">🎭 FACE REVEAL NA 1000 SUBS!</p>
+                </div>
+            </div>
+
+            <div class="card p-6 border-b-4 border-blue-500 shadow-xl">
+                <h2 class="text-2xl brawl-font mb-4 uppercase text-purple-400">KSAWIBOX007: 50 SUBS</h2>
+                <div class="progress-container mb-4">
+                    <div id="ksawi-progress-bar"></div>
+                </div>
+                <div class="flex justify-between text-xl font-bold">
+                    <span id="ksawi-current" class="text-purple-500 font-mono">5</span>
+                    <span class="text-blue-500 font-mono">50</span>
+                </div>
+                <p id="ksawi-needed" class="text-center text-xs text-gray-400 mt-2 uppercase font-bold italic">Ładowanie celu...</p>
+            </div>
+        </section>
+
+        <!-- Q&A Formularz -->
+        <section class="card p-6 border-2 border-yellow-500/50 bg-[#0f172a]">
+            <h3 class="section-title text-yellow-400 justify-center">
+                WIADOMOŚCI OD FANÓW <span id="qa-count" class="counter-badge">0</span>
+            </h3>
+            <form id="qa-form" class="space-y-4 max-w-2xl mx-auto mb-10">
+                <input type="text" id="qa-nick" required placeholder="Twoja ksywka..." class="w-full p-4 rounded-xl outline-none text-white border-2 border-slate-700 bg-slate-900 focus:border-yellow-500">
+                <textarea id="qa-question" required placeholder="Zadaj pytanie lub napisz coś miłego..." class="w-full p-4 rounded-xl outline-none text-white border-2 border-slate-700 bg-slate-900 h-24 focus:border-yellow-500"></textarea>
+                <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-4 rounded-2xl brawl-font text-2xl uppercase transition-transform active:scale-95 shadow-[0_4px_0_rgb(161,98,7)]">
+                    WYŚLIJ WIADOMOŚĆ! 🔥
+                </button>
+            </form>
+
+            <div id="questions-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8"></div>
+        </section>
+
+        <!-- Udostępnianie strony -->
+        <footer class="text-center p-8">
+            <p class="text-gray-400 text-sm mb-4 uppercase font-bold tracking-widest">Podziel się stroną z ziomkami!</p>
+            <div class="max-w-md mx-auto share-box">
+                <span id="page-url" class="text-yellow-500 font-mono text-sm truncate mr-2">CZEKAM NA PUBLIKACJĘ...</span>
+                <button onclick="copyLink()" class="bg-yellow-500 text-black px-4 py-1 rounded font-bold text-xs uppercase hover:bg-yellow-400 transition-colors">Kopiuj</button>
+            </div>
+        </footer>
+
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getFirestore, doc, onSnapshot, setDoc, collection, addDoc, serverTimestamp, query, increment, updateDoc, getDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+
+        // Konfiguracja Firebase (dostarczana przez środowisko)
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const auth = getAuth(app);
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'kuba-ziutek-ekipa-github';
+
+        // Funkcja kopiowania linku
+        window.copyLink = () => {
+            const urlText = document.getElementById('page-url').innerText;
+            const tempInput = document.createElement("input");
+            tempInput.value = urlText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            alert("Skopiowano link do schowka! 📋");
+        };
+
+        async function init() {
+            // Ustawienie aktualnego adresu w stopce
+            document.getElementById('page-url').innerText = window.location.href;
+
+            // Logowanie anonimowe dla Firebase
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+            } catch (e) { console.error("Błąd logowania:", e); }
+
+            onAuthStateChanged(auth, (user) => {
+                if (!user) return;
+                setupListeners();
+            });
+        }
+
+        function setupListeners() {
+            const statsRef = doc(db, 'artifacts', appId, 'public', 'data', 'stats', 'current');
+            
+            // Inicjalizacja i licznik odwiedzin
+            getDoc(statsRef).then(s => {
+                if(!s.exists()) setDoc(statsRef, { kubaSubs: 901, ksawiSubs: 5, visits: 1 });
+                else updateDoc(statsRef, { visits: increment(1) });
+            });
+
+            // Słuchanie zmian statystyk na żywo
+            onSnapshot(statsRef, (snap) => {
+                if (snap.exists()) {
+                    const d = snap.data();
+                    document.getElementById('visit-count').innerText = d.visits || 0;
+                    document.getElementById('kuba-current').innerText = d.kubaSubs || 0;
+                    document.getElementById('kuba-progress-bar').style.width = Math.min((d.kubaSubs/1000)*100, 100) + "%";
+                    document.getElementById('ksawi-current').innerText = (d.ksawiSubs || 0) + " SUBS";
+                    document.getElementById('ksawi-progress-bar').style.width = Math.min((d.ksawiSubs/50)*100, 100) + "%";
+                    document.getElementById('ksawi-needed').innerText = "Wspieraj go: " + d.ksawiSubs + "/50 Subs";
+                }
+            }, (error) => console.error("Błąd stats:", error));
+
+            // Słuchanie wiadomości Q&A
+            const qaQuery = query(collection(db, 'artifacts', appId, 'public', 'data', 'questions'));
+            onSnapshot(qaQuery, (snap) => {
+                document.getElementById('qa-count').innerText = snap.size;
+                const list = document.getElementById('questions-list');
+                if (!list) return;
+                list.innerHTML = "";
+                const docs = snap.docs.sort((a,b) => (b.data().timestamp?.seconds || 0) - (a.data().timestamp?.seconds || 0)).slice(0, 10);
+                docs.forEach(docSnap => {
+                    const q = docSnap.data();
+                    const div = document.createElement('div');
+                    div.className = "bg-slate-800 p-4 rounded-xl border-l-4 border-yellow-500 shadow-lg animate-in fade-in slide-in-from-bottom-2 duration-500";
+                    div.innerHTML = `
+                        <p class="font-bold text-yellow-500 text-sm mb-1">@${q.nick || 'Anonim'}</p>
+                        <p class="text-white text-md">${q.question || ''}</p>
+                    `;
+                    list.appendChild(div);
+                });
+            }, (error) => console.error("Błąd Q&A:", error));
+        }
+
+        // Obsługa wysyłania pytań
+        document.getElementById('qa-form').onsubmit = async (e) => {
+            e.preventDefault();
+            const nick = document.getElementById('qa-nick').value;
+            const msg = document.getElementById('qa-question').value;
+            
+            try {
+                await addDoc(collection(db, 'artifacts', appId, 'public', 'data', 'questions'), {
+                    nick: nick,
+                    question: msg,
+                    timestamp: serverTimestamp()
+                });
+                e.target.reset();
+                const btn = e.target.querySelector('button');
+                btn.innerText = "WYSŁANO! ✅";
+                setTimeout(() => btn.innerText = "WYŚLIJ WIADOMOŚĆ! 🔥", 2000);
+            } catch (e) {
+                console.error("Błąd wysyłania:", e);
+                alert("Wystąpił błąd przy wysyłaniu.");
+            }
+        };
+
+        init();
+    </script>
+</body>
+</html>
